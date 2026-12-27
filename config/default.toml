@@ -1,0 +1,46 @@
+# Default configuration for RŪVI
+# User overrides are stored in ~/.config/ruvi/settings.toml
+
+[appearance]
+theme = "lunar_chrome"
+accent = "lavender"       # "lavender" | "lilac" | "rose" | "silver"
+animation_intensity = 1.0 # 0.0 .. 1.0
+reduced_motion = false
+window_width = 440
+window_height = 580
+
+[voice]
+enabled = true
+volume = 0.85             # 0.0 .. 1.0
+tts_engine = "auto"       # "auto" | "piper" | "spd-say"
+stt_engine = "vosk"       # "vosk"
+mic_device = "default"
+max_record_seconds = 15
+
+[privacy]
+wake_word_enabled = false
+wake_word_model_path = ""
+wake_word_threshold = 0.55
+wake_word_cooldown_sec = 2.5
+save_history = false
+audio_retention = "none"  # never persist raw mic recordings by default
+ollama_enabled = false
+ollama_model = "qwen2.5:1.5b"
+ollama_url = "http://127.0.0.1:11434"
+ai_provider = "ollama"
+intelligence_mode = "local"
+research_enabled = false
+confirm_remote_escalation = true
+remote_enabled = false
+remote_endpoint = ""
+remote_model = ""
+max_context_turns = 12
+persistent_memory_enabled = false
+
+[behavior]
+start_minimized = false
+start_on_login = false
+confirm_app_launch = false
+confirm_system_changes = true
+verbosity = "concise"
+log_level = "warning"
